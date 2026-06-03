@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Mi Chetos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <!-- Main content -->
+        <main>
+            <!-- Sections will be toggled via JS -->
+            <section id="section-counter" class="page-section active">
+                <div class="section-header">
+                    <h1>Para mi Chetos</h1>
+                    <p id="love-counter-section">Calculando nuestro tiempo...</p>
+                </div>
+            </section>
+
+            <section id="section-messages" class="page-section">
+                <h2>💖 Mensajes para mi Chetos 💖</h2>
+                <div class="message-grid">
+                    <div class="message-card" data-message="Mis dias brillan desde que te conoci.">
+                        <div class="heart">❤️</div>
+                    </div>
+                    <div class="message-card" data-message="Siempre que te pienso, digo: Ya quiero poder sostener su manito otra vez...">
+                        <div class="heart">❤️</div>
+                    </div>
+                    <div class="message-card" data-message="Te acordas esa primera noche juntos?.. Yo no dejo de revivirla.">
+                        <div class="heart">❤️</div>
+                    </div>
+                    <div class="message-card" data-message="Una de mis cosas favoritas es escucharte cantar, verte jugar, verte reirte...">
+                        <div class="heart">❤️</div>
+                    </div>
+                    <div class="message-card" data-message="Estoy agredecido de que sigas en mi vida, que seas quien sos, que seas mi Chetos.">
+                        <div class="heart">❤️</div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="section-gallery" class="page-section">
+                <h2>📸 Nuestros Recuerdos 📸</h2>
+                <div class="photo-grid">
+                    <!-- Placeholder images; replace src with actual photos -->
+                    <img src="foto1.jpg" alt="Recuerdos 1">
+                    <img src="foto2.jpg" alt="Recuerdos 2">
+                    <img src="foto3.jpg" alt="Recuerdos 3">
+                    <img src="foto4.jpg" alt="Recuerdos 4">
+                    <img src="foto5.jpg" alt="Recuerdos 5">
+                </div>
+            </section>
+
+            <section id="section-music" class="page-section">
+                <h2>🎶 Te Dedico Esta Canción! 🎶</h2>
+                <div id="youtube-player"></div>
+            </section>
+
+            <section id="section-quiz" class="page-section">
+                <h2>💘 ¿Te acordas de estas cosas? 💘</h2>
+                <div id="quiz-container">
+                    <!-- Quiz will be injected by JS -->
+                </div>
+                <button id="submit-quiz" class="quiz-btn">Enviar Respuestas</button>
+                <div id="quiz-result"></div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <p>Hecho con ❤️ para ti, siempre.</p>
+        </footer>
+
+        <!-- Navigation buttons -->
+        <div id="section-nav">
+            <button id="prev-section" class="nav-section-btn">← Anterior</button>
+            <button id="next-section" class="nav-section-btn">Siguiente →</button>
+        </div>
+    </div>
+
+    <!-- Modal for messages -->
+    <div id="message-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <p id="modal-message-text"></p>
+        </div>
+    </div>
+
+    <!-- Shooting stars container -->
+    <div id="shooting-stars"></div>
+    <script src="script.js"></script>
+</body>
+</html>
